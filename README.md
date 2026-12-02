@@ -1,0 +1,1 @@
+# lab6-File-analysis-and-scanning-results.
