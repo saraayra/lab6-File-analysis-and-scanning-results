@@ -4,7 +4,7 @@ Five short exercises in packet forensics, Nmap/Nessus output interpretation and 
 
 | | |
 |---|---|
-| **Author** | Sara Ayra |
+| **Author** | Sara Ayra Binti Sh Ahmad Zakie 52215125545|
 | **Module** | IKB21004 & IKB21403 Vulnerability Analysis |
 | **Task** | File analysis — scanning result |
 
